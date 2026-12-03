@@ -29,7 +29,6 @@ export default async function Home() {
         applicationCategory: "LifestyleApplication",
         operatingSystem: "Any",
         offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
-        creator: { "@type": "Person", name: "aristxa", url: "https://github.com/aristxa" },
       }) }} />
       <section className="relative mt-2 overflow-hidden rounded-[32px] bg-cobalt px-6 pb-10 pt-12 text-paper sm:px-12 sm:pb-16 sm:pt-16">
         <div aria-hidden className="pointer-events-none absolute inset-0">

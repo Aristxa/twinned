@@ -52,7 +52,7 @@ export default function AudioTwinGuide() {
       headline: "How to find your Spotify Audio Twin (Wrapped 2026)",
       datePublished: UPDATED,
       dateModified: UPDATED,
-      author: { "@type": "Person", name: "aristxa", url: "https://github.com/aristxa" },
+      author: { "@type": "Organization", name: "Twinned", url: SITE_URL },
       publisher: { "@type": "Organization", name: "Twinned", url: SITE_URL },
       mainEntityOfPage: `${SITE_URL}/audio-twin`,
       citation: SOURCE,
@@ -134,7 +134,6 @@ export default function AudioTwinGuide() {
         </dl>
 
         <p className="mt-12 text-sm">
-          Written by <a className="underline underline-offset-2" href="https://github.com/aristxa" rel="noopener">@aristxa</a>, who made Twinned.
           Twinned is free and independent, not affiliated with Spotify. Spotify and Wrapped are trademarks of Spotify AB.
         </p>
       </div>
