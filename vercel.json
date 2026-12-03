@@ -1,0 +1,12 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "nextjs",
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "twinned-chi.vercel.app" }],
+      "destination": "https://gettwinned.vercel.app/:path*",
+      "permanent": true
+    }
+  ]
+}
